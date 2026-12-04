@@ -1,0 +1,1076 @@
+{
+  "baseline_date": "2026-12-04",
+  "files": [
+    {
+      "path": "050912/050912-01.pdf",
+      "bytes": 6848483,
+      "sha256": "575465523293fd38a81fd05cafe68faf0220ca4d51e5b3ae5873f2f4379c09d5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-01.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "050912/050912-02.ppt",
+      "bytes": 591872,
+      "sha256": "c93eec61859c9caff5f6e817ebaf9ecca984f3883a1958a6204982c34d2a34a6",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-02.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "050912/050912-03.ppt",
+      "bytes": 448512,
+      "sha256": "43c2954430e0554ccf35f00b61d21b1609c2767556315382ed2ffdae23341eef",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-03.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "050912/050912-04.ppt",
+      "bytes": 1506304,
+      "sha256": "4fc1d9eed276fb9e2ca29664f940b905cec1ae57aff4b3fb7159dc6825aef522",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-04.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "050912/050912-05.ppt",
+      "bytes": 1425920,
+      "sha256": "69189d54b04ed275c2c4b2b52dec873d281b5a30ea0f239cb324f244277c21e2",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-05.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "050912/050912-06.ppt",
+      "bytes": 410112,
+      "sha256": "88d02f74ccfbbb85ef0b12f719b5715fedd85c8da5bf969618eee56939a21a1e",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-06.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "050912/050912-08.pdf",
+      "bytes": 283364,
+      "sha256": "619f3c9567d245966c0217160c5d3eaf1d5af509d3353a34cc533bfb213a5a71",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-08.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "050912/050912-10.ppt",
+      "bytes": 137728,
+      "sha256": "d2679926077c76416968cb8d7e5bd52aa3ac2b952c5e28e65e095697ac0a1ae2",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/050912/050912-10.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-01.ppt",
+      "bytes": 4203008,
+      "sha256": "dce6a1f1da9e911ffbd5fc5fa521dfd730159c201857826331e3259315035f83",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-01.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-03.pdf",
+      "bytes": 102952,
+      "sha256": "43cb28f4e1d23ee0120325b461fef5a2965c36b29ba005a69f736446bacf76bc",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-03.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-04-1.ppt",
+      "bytes": 635904,
+      "sha256": "c413a3acbb60cb61c56a5a2b3ead3233b337efac3e0c165ed289c1a4a91fced0",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-04-1.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-04-2.pdf",
+      "bytes": 1457080,
+      "sha256": "85e5f6b5f526803b0db89961e400fd4704d8557f100016e0b0e06f5e46c2c225",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-04-2.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-05.ppt",
+      "bytes": 725504,
+      "sha256": "1679f902e83fbd2d7113e56eaa2f8a390a9e31ab6675442a792cd5900ac622e6",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-05.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-06.ppt",
+      "bytes": 1332736,
+      "sha256": "c605edd47a63300d10a3b73cbdff452ccfc37c015914cd4f40c6679d9a82471b",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-06.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-07.ppt",
+      "bytes": 342528,
+      "sha256": "3cc4736f2dcae693ff71eac8092d0ff12fff39fd6a2cc7985488c5396595d8e6",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-07.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "070316/070316-08.ppt",
+      "bytes": 318976,
+      "sha256": "34c1e589207eefe5b15bad1ba3f23770adf5ea513146f4874f9851fc6313d374",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/070316/070316-08.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "080307/080307-01.ppt",
+      "bytes": 3574784,
+      "sha256": "fb12ee32113911b27d2db44486e43314e21e4d062615c24d558def5d2beda1c8",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/080307/080307-01.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "080307/080307-02.pdf",
+      "bytes": 759327,
+      "sha256": "c09697b3ae82797c31a178d5ff9688ab791c61373723b67d97f9ed3ebe7e5cca",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/080307/080307-02.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "080307/080307-03.ppt",
+      "bytes": 862720,
+      "sha256": "770db0f17bb45da0e5c9522626f52be87efddaf1cdd68ad46bfaaa625e6d3252",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/080307/080307-03.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "080307/080307-04.ppt",
+      "bytes": 685056,
+      "sha256": "c361b4bb136cf60b7793a9dddabe0074673f40533f6fc84972ce2666ceda7bbe",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/080307/080307-04.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "080307/080307-05.ppt",
+      "bytes": 24223232,
+      "sha256": "baf1ad22fd68a124682dcb5e82fdf7a194edfd69dc31d25b7a3cd10200c6de34",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/080307/080307-05.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "080307/080307-06.ppt",
+      "bytes": 886272,
+      "sha256": "1f58787989b6b54691e9bad47821f20cc6fcb1f4b6417fe559e4c781eb24dab1",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/080307/080307-06.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-01.ppt",
+      "bytes": 5423616,
+      "sha256": "7ef8ba503d9426bd91d70f6e6316f34eb27379df3fd17687cad13146e5cf47e3",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-01.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-02.ppt",
+      "bytes": 600576,
+      "sha256": "6f545246c162385bbdf3c5c155fb5a875e04ea5405a25708812b5e56c37c084b",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-02.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-04.ppt",
+      "bytes": 899072,
+      "sha256": "7c9e8adb79282dfc5d0de0c933183780671a924adf7e4270fc60204030ead455",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-04.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-05.ppt",
+      "bytes": 894464,
+      "sha256": "a8419e235c320c2fce7f80836b49f1c8f0f086fab8481787b5e8806b6da607c5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-05.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-06.ppt",
+      "bytes": 2676224,
+      "sha256": "dee5f1ab16eece23efa88041e1d867fa771eecb27b9d22cdd2c3f776d1388b1a",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-06.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-07.pptx",
+      "bytes": 1278603,
+      "sha256": "13ac58265232f61b734ae92a6d33dc84e6b7690cd5e7efa5c21a550bac9a1234",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-07.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-08.pdf",
+      "bytes": 34219,
+      "sha256": "7028baf1fc454c1965700e5176a2d4da115ab7a6d838596eea4d1785aa629297",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-08.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-09.ppt",
+      "bytes": 1709568,
+      "sha256": "3c35afbb266be56c850550555274f1c94e2cff03e514dfabb214a978dd9de892",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-09.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-10.ppt",
+      "bytes": 3830272,
+      "sha256": "934ab68675b699adb94402d5cb3ed95341c0373ed406b99ca511c3e1cbee471c",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-10.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "090303/090303-11.ppt",
+      "bytes": 433664,
+      "sha256": "40b8ae1eb0c9bfd321e230d54d9d722c54ee13cdb00b7f573e13738abed0818f",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/090303/090303-11.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-01.pdf",
+      "bytes": 210651,
+      "sha256": "b73b8f281e1bc38466082cd4e11f3fbafae39d65475ab97e43494d7c96e483b3",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-01.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-03.pptx",
+      "bytes": 323881,
+      "sha256": "07979ee642316d34196f2afb9e0af452ab73cd75da98c978fcad44b1ae9e5c40",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-03.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-04.pdf",
+      "bytes": 709146,
+      "sha256": "b6a22b8890536c05bfbb563d9107d1f151692299ddbbc62bc152e6de17116abd",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-04.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-05.ppt",
+      "bytes": 3546624,
+      "sha256": "593f8a6b03780d28b95f7f8210fc9b835f9aea537522b8c1d2650d12fdce05d8",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-05.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-06.pptx",
+      "bytes": 3165010,
+      "sha256": "9863368da1a182970f47625dbc59e507a5ecb3a9cc95c183c0466ccaa848ec7f",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-06.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-07.pdf",
+      "bytes": 1487702,
+      "sha256": "39a12f29f53515ae64ffbcbfd46ef5245241becbba80787b841c16479d945cae",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-07.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-08.pdf",
+      "bytes": 2576042,
+      "sha256": "adccd12eba4ebfffdb96847fc6c650bc9e2b4c5eb094097e8f291497303060f7",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-08.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-09.ppt",
+      "bytes": 477184,
+      "sha256": "baf06925c7b21c587372dff51b96fb060af7dd8dbd137817694a46fcc9c1da63",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-09.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-10.ppt",
+      "bytes": 2624000,
+      "sha256": "23dba189e87a335775189ea6c472214914697dfc36ef2c27b36c31ec5f9d8aba",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-10.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-11.pdf",
+      "bytes": 156571,
+      "sha256": "e98e300a54d2a8a5857c623dce10db483ec1ceaefa799136777866cdc29878fd",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-11.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-12.pptx",
+      "bytes": 528157,
+      "sha256": "fc48e0eb33096a7c621be28bd9797c611496a1ea0bc3338ebaac1717bd3573d8",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-12.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "100301/100301-13.ppt",
+      "bytes": 1560576,
+      "sha256": "fb396a1fb8156988daffbf5936ee92b4cb126b060b59b93b0a6ddb2823a022bb",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/100301/100301-13.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-02.pdf",
+      "bytes": 839139,
+      "sha256": "a1cab32c5edb7a0ec2fdce375090d7dd9c4e500d0a3c6fe3b26afebac4f9e07e",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-02.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-03.pdf",
+      "bytes": 1966585,
+      "sha256": "ba56f783e69f764752cfa6f8ff6a6a1dbcea9315dabd15fad93b7ef66fd3c1c6",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-03.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-04.pdf",
+      "bytes": 3885072,
+      "sha256": "ab3d3405f9e85698f0437fd92fc28e37ed3ee035d8f74ae1febc0407eb736317",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-04.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-05.pdf",
+      "bytes": 359022,
+      "sha256": "2681f49948feeadb86b4462beade320b7b9901d594b1d4bf935e109d07196476",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-05.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-06.pdf",
+      "bytes": 3963653,
+      "sha256": "db148e6241450637c9765b77832a8b3d1a885a408cb1446fa8c84d53a2bc6aa3",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-06.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-07.pdf",
+      "bytes": 18909844,
+      "sha256": "4f598778d2bb4be72e557ccf9b3ab397d019228fd7fc5725f53aee8451404e32",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-07.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-08.pptx",
+      "bytes": 632440,
+      "sha256": "302b624c9d1ac5702bcdad6d1b8440e9e7a4ebbf95469bd87f1d974b9359eb9e",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-08.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-09.pptx",
+      "bytes": 274990,
+      "sha256": "1fe7ede8c4c8d901d8b15ee4a8014f77d27b9df71004c96abfbe406760daaaae",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-09.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-10.pdf",
+      "bytes": 641717,
+      "sha256": "903b84a64416e4a762cec4bf3d6bc52c4ab2a9521671a2b3f74baa1fa891456a",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-10.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-11.pdf",
+      "bytes": 120456,
+      "sha256": "05a85f86640ed40980ac2904d10755403ca43b9462fe5902cf21fda3ccad462c",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-11.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-12.pdf",
+      "bytes": 361193,
+      "sha256": "640a8ce181f9b411db7cfedea663328b93a5197af6534983976e12248320bafe",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-12.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "110310/110310-13.pptx",
+      "bytes": 350851,
+      "sha256": "569b3d30da13331152f24a6fad1689b686c4a8cd60c9307fa1ce6e30b963051a",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/110310/110310-13.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-02.pdf",
+      "bytes": 776265,
+      "sha256": "4191668d24db762bbe7ae19c37341dc603cc9fde618acb6500bdd07848a0ef0a",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-02.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-04.pptx",
+      "bytes": 1021979,
+      "sha256": "9c6e13e5647805a4d90456802c4751bbdc377820b4cb4c530272ed71bf444537",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-04.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-05.pdf",
+      "bytes": 1495182,
+      "sha256": "8c7580854c1125168ce922daf9d82eef171f9e0b5da083357f3d31555a9927d6",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-05.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-06.pdf",
+      "bytes": 2030944,
+      "sha256": "e666cb4576f8483904d6cea6779ce3f3f2b65a92e04f0488d4b08563bb53b567",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-06.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-07.ppt",
+      "bytes": 1866240,
+      "sha256": "a24c1a22c82a7297ad9bce5637f42c96b951e090d19807425b0fd4b27421d972",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-07.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-08.pdf",
+      "bytes": 350738,
+      "sha256": "e985a4730c32654a3afc06e9380d2bc898b5e7d983932fbe6363d27443f45fbe",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-08.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-09.ppt",
+      "bytes": 325120,
+      "sha256": "459efd531ada8c531393b374a32bfaa48ed8df73d74582426d4e1e832e77a526",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-09.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-10.pptx",
+      "bytes": 937944,
+      "sha256": "a44d0ac1806633a1021170af720835e1f3bac4d8d18cd65ea6f1f5dbe9a07762",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-10.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-11.pptx",
+      "bytes": 2798661,
+      "sha256": "45d4910ea974510c9f16c2d11b1ab67e280fa7e743bd91763f976cb63694d470",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-11.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-12.pdf",
+      "bytes": 1382757,
+      "sha256": "6bf71ff5cfac757e430f13253d87068b396014ae661bec736dccd643c6d2eab1",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-12.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-13.pptx",
+      "bytes": 374120,
+      "sha256": "7c8304d795249a69cd2fb603d801370d78b65354b4c2f4bd7dcd332b4da8fa65",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-13.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-14.pdf",
+      "bytes": 6296183,
+      "sha256": "6196e8f4f723382cd96391601eee8893beb74699b1cb21835d655e2b77187e7b",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-14.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "120308/120308-15.pdf",
+      "bytes": 1884351,
+      "sha256": "0db3d7cc9c304e897750c3e38b2dfe526d42a4fa4cc2d07b42b8eb8b823b8deb",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/120308/120308-15.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-01.pdf",
+      "bytes": 5190608,
+      "sha256": "42d8b56421315122c2949c68a60343ac744fe2d5c64f770caa5d4349744a8ec3",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-01.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-02.pdf",
+      "bytes": 300599,
+      "sha256": "82d278e0906bd69446d45cfb40e491030a2ff9076d0af5d46c21984af166e600",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-02.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-03.pptx",
+      "bytes": 754483,
+      "sha256": "aad16b6a8a8155c8d9c24b048933748c4b5794ebfa2965d36ed8091ee5b3a3d9",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-03.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-04-BR.pdf",
+      "bytes": 80130,
+      "sha256": "2ba98dee9bcf6f546a86b95ce9f0839c8bed7b8344a5245dda1b3748cf9326c0",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-04-BR.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-04-NA.pdf",
+      "bytes": 65344,
+      "sha256": "792053f1d620cd0d258caf1f8c815f0ba37ddf43dd38928fef9b5a628aede5d0",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-04-NA.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-04.pdf",
+      "bytes": 2269620,
+      "sha256": "0668df24c66726e1804119eeec29d276a481b61d4a8853be2ebf69de70249446",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-04.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-06.ppt",
+      "bytes": 2388480,
+      "sha256": "2252cb6d845c1c0ed597d3a3e2b5cfd3b9fca0585e21068d1d43cfc10c487e25",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-06.ppt",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-07.pdf",
+      "bytes": 1530986,
+      "sha256": "3e7cb9133cc8604c1775761378d94220f6f83e9c9520a8ce1d678bd4c7429073",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-07.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-08.pdf",
+      "bytes": 2037309,
+      "sha256": "a7080419951186046b89a2aac3e1d2b48636cc8eb2ce4eecef4c298e8cc6658d",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-08.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-12.pdf",
+      "bytes": 5305130,
+      "sha256": "8dca73f39808eb36bf89de015ae7e48e42f9eeaae14aec400c4e5c97b007d123",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-12.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "130301/130301-13.pdf",
+      "bytes": 753242,
+      "sha256": "e4297c49bacac9f45e07fda1c775acd5bf8b544f32867d404521ad1488c1aaa1",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/130301/130301-13.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "140228/140228-01.pdf",
+      "bytes": 611246,
+      "sha256": "4059c3393368974edd3fd284479db5026d06f01360350de0e4d5c88ec47a07cd",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/140228/140228-01.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "140228/140228-03.pptx",
+      "bytes": 187982,
+      "sha256": "7e0cbf07b07b42937ceb211e91a8683385dece4ac86682471f19830e9f3b4a44",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/140228/140228-03.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "140228/140228-06.pptx",
+      "bytes": 781463,
+      "sha256": "3325677ab1996d4f8037d3fc6cff53f4aff5a426f9053272365da6116e0f79f5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/140228/140228-06.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "140228/140228-07.pdf",
+      "bytes": 420024,
+      "sha256": "31d71bcfeebe2ede819060afc72bc25fdf87b7d300e88fb808598a0fec34ea74",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/140228/140228-07.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-01.pdf",
+      "bytes": 5831695,
+      "sha256": "432ebcec361e4d941faee5a164dc98026b8272e6860f1d2942d904f4aa9b2655",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-01.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-02.pptx",
+      "bytes": 828190,
+      "sha256": "9e29bbbf2ee39f85b0ec9b6794ff67b874cba951bc667fde1c55606260bf3ec8",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-02.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-03.pdf",
+      "bytes": 795295,
+      "sha256": "0af33aaf79171c9c0f75c167addcf1d63f8e58152fbd1c2635667fa176a99669",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-03.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-04.pptx",
+      "bytes": 1041445,
+      "sha256": "d490c33f8392514684ff636d87b929a36823b80e26064daf1e517486256ba59d",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-04.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-05.pdf",
+      "bytes": 452601,
+      "sha256": "4a0e2c23c3326f968d6359c6e8f2882446d87328271aa62772155417d89f8ae5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-05.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-06.pptx",
+      "bytes": 14349369,
+      "sha256": "ff08a67b8deb7b8b20220214bede2c51462ca1534707129e3b73a3a757df40a3",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-06.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-07.pdf",
+      "bytes": 200735,
+      "sha256": "105261adc3f344dd1a606da32c1ba92db10047158dcab2754a3ae486a4cf50ec",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-07.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-08.pdf",
+      "bytes": 813736,
+      "sha256": "4776062ab5ad4cd40b281ef9b5302f1f403dd4115a2305013107f84731be9d6d",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-08.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-09.pdf",
+      "bytes": 1474690,
+      "sha256": "a92045afc1144aec27cfcb7597735ee3876bafa8d86b7ad3c1476c6b18895e45",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-09.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-10.pdf",
+      "bytes": 503058,
+      "sha256": "76c384abc4d399de74306ab1f433041cd108b687880ec08213d22ab808053ba9",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-10.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-11.pdf",
+      "bytes": 7905520,
+      "sha256": "65b9f471e7318036e8ef3ec12a9430391156c922efea7d2c73dd11e272353790",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-11.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-12.pdf",
+      "bytes": 1064337,
+      "sha256": "29bbe8ea6ad6b62468c4a775039bad40c40bbfe91483031b4e78b0526659a72d",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-12.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-13.pdf",
+      "bytes": 773924,
+      "sha256": "1c602b821e42e5a8d151e85ba2efea854f63c521b9c1a44285327198ccf17bb0",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-13.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-14.pptx",
+      "bytes": 1058132,
+      "sha256": "67ef556ebe157087da56a405120e6a8fbd15d86c2203a02883f2b08cd78df9fb",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-14.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-15.pptx",
+      "bytes": 1954450,
+      "sha256": "9e64d6dd0408389bd1e7033912c475d39ebf928370add9b2a02ea9b1b53e7aa2",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-15.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-17.pdf",
+      "bytes": 889389,
+      "sha256": "39fd37f01a3cdbc61134116078fd1493baa60317337204fb75d939429762a0e4",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-17.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-18.pdf",
+      "bytes": 684761,
+      "sha256": "5bf017a4e5c1a88cfa8f2c8313cd2031f252b496df29c751b71f5dbd087a9f23",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-18.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-19.pptx",
+      "bytes": 4454143,
+      "sha256": "642d410e2dc940160d3dcd1d475eb9550072e8dfb6d83835bfd3f44cc8acd810",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-19.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "160307/160307-20.pdf",
+      "bytes": 3267625,
+      "sha256": "2491e3ec290f5b6a3b575420ae370d71955a79cf1062f467d4bb66b61825fdbe",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/160307/160307-20.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "16thProgram.pdf",
+      "bytes": 361825,
+      "sha256": "f30263d5f840e6eafdb30a31b755ac1fec3ab83eeea0f70c8c9364a7efb52816",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/16thProgram.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-01.pptx",
+      "bytes": 1117321,
+      "sha256": "b47585bcb924efccf4d2fd8b95a85f55a1590508819e4567ea9ef01280df724f",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-01.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-02.pdf",
+      "bytes": 730416,
+      "sha256": "6358f0dedfef5c6ef87b07300b9034e9b2d9f365ce8f9a3b9e59c2c601ea54e6",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-02.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-03.pdf",
+      "bytes": 1997478,
+      "sha256": "00d865a0aec3912630d779a702f3f3165d2f67a0331e975bca2a88ce52977a5d",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-03.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-04.pptx",
+      "bytes": 880536,
+      "sha256": "8a804fa0aaa21395bf299f2c09ef6377fb3aad7f73bfc663fdbddb714475acf9",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-04.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-07.pptx",
+      "bytes": 2923447,
+      "sha256": "d111084ac5cfe2b0bcf3e1875d8a01a3b38ff3415265cf5f0a877d76915fbfcb",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-07.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-08.pptx",
+      "bytes": 604958,
+      "sha256": "d2cb5285b8e71c85f3ffc32af7539b65fbcd8404bff67d4768004386439b9b33",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-08.pptx",
+      "origin": "alternate_format"
+    },
+    {
+      "path": "170306/170306-09.pdf",
+      "bytes": 2516918,
+      "sha256": "b3c86d794a35f65be2baa78c2cb8add68d131a4d7cbd096ddc49ad2998a412f7",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-09.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-10.pdf",
+      "bytes": 879231,
+      "sha256": "f83ec2dae8c891a25c4f4df484ca0be40f746f7f8fdf1741ce9fba6bd6e42762",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-10.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-11.pdf",
+      "bytes": 441580,
+      "sha256": "6800bf67b4afbacd357f3e9a8d7e0860e57ce32fa0dc471cbb81ed6847f4c5d5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-11.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-12.pdf",
+      "bytes": 457271,
+      "sha256": "541e144a591cd820ddaae5e1c8a3a413e6e352415561fd571126d97c36ed4a39",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-12.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-14.pptx",
+      "bytes": 1891795,
+      "sha256": "f7fdf567621009ff4edc6842c4f96e5f69446447884d89dbee2922bb8715d1c9",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-14.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-17.pdf",
+      "bytes": 513263,
+      "sha256": "654a4ef8a32a3b18d569947e74eacd80ddb795abf26c21f9f2cf73d94a40326c",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-17.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-18.pptx",
+      "bytes": 2064596,
+      "sha256": "c0d4b843e72a85a8df0477ff0037896935002cec40f75562849994581a718cf4",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-18.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "170306/170306-25.pptx",
+      "bytes": 6321593,
+      "sha256": "90ed324b946ef8359fe85a00a503415a7041cf81d47b4ca51e46e026c66e1553",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/170306/170306-25.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "17thProgram_for_web.pdf",
+      "bytes": 170046,
+      "sha256": "74d5cc09ac3e60edd90489c910fb3358745c57781da829624bddccd1f4b6a917",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/17thProgram_for_web.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-02.pptx",
+      "bytes": 875193,
+      "sha256": "49e814c272b195497399f056d366e2e696b276eb3b7644c0cdcf28e589e78144",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-02.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-04.pdf",
+      "bytes": 402256,
+      "sha256": "1c47784290dd963a7145c298f8d4e9bab5ff45a6e4d09bf5d5fdfbb72ace7627",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-04.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-06.pptx",
+      "bytes": 2525916,
+      "sha256": "6b17c71b934936f2560ce7c06cc36e08f46f02114c957bbf3b2851ce44e5d5fb",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-06.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-07.pptx",
+      "bytes": 4794097,
+      "sha256": "9d214b9787b8b2ff68d28e546d017fae868662a4489327277e605a631fcc235e",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-07.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-08.pptx",
+      "bytes": 480593,
+      "sha256": "a36d0c2fb1d1390119b3d8b625084b18542a286d2e69e9eb6d316818d63970a6",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-08.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-09.pdf",
+      "bytes": 618426,
+      "sha256": "108340ec6007b2ec6d4ee8a3960123313017734d64af7e2a5a2cd76451ac2575",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-09.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-12.pptx",
+      "bytes": 800144,
+      "sha256": "36dc3bb4c847017a57c0c92aafe7d9575be1012437cf21dcbf3aed236287a3d5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-12.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-13.pptx",
+      "bytes": 70551,
+      "sha256": "620376aebd715ed5d67d3ec7451a88538c8d1913b4b9ddc641265a69de2a7c01",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-13.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-14.pptx",
+      "bytes": 126701,
+      "sha256": "2bbb6bbb44dd83bc3dae1300b7aae8162771791a1b102a9d7bfbe219fd02fbcd",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-14.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-15.pdf",
+      "bytes": 1259028,
+      "sha256": "de64c40de0c4aea3b09148e303b79d06191c08f0084775863efa2db90ac8aca4",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-15.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-16.pdf",
+      "bytes": 3673170,
+      "sha256": "b83bec1eb048a48b5ad56b3ff2df1b4d4b94ddd5201f41c90b711b1972930d07",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-16.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-17.pdf",
+      "bytes": 1312930,
+      "sha256": "c95ac5e29733696c6ea3d3456a276af353f8d9404f0779b40249353b6402d780",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-17.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-18.pdf",
+      "bytes": 5980422,
+      "sha256": "d0577bed549eb0eba65d88a1c7206f0a15499e5f3d880cc264366aa7907c1e31",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-18.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-19.pptx",
+      "bytes": 1647711,
+      "sha256": "ccb8f1a77e92695cc0b9c9618ec32a8ad78fce2f27257ff00cd1967cba38ffe5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-19.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-20.pdf",
+      "bytes": 2915377,
+      "sha256": "3219174f6ebc325e56a47662d9650775d9d2d7d6e60159a4ffb726d644a8fd5e",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-20.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-25.pdf",
+      "bytes": 1238953,
+      "sha256": "2471e5bd857fc03426d27a1230d2bdfee31abc8968dabd6000012f6bd5d4a88c",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-25.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-26.pdf",
+      "bytes": 1564158,
+      "sha256": "f0118bd9ffc2a54bc49921321c88bac4aa2d6568b4e89107a9a8a9b77fdbc49a",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-26.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "180306/180306-27.pdf",
+      "bytes": 1657388,
+      "sha256": "1f24fa085148de9548226f95e619ff1d1ffaf750cd2a87c48d2e82894ddd44fe",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/180306/180306-27.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "18thProgram.pdf",
+      "bytes": 282577,
+      "sha256": "ec86675fdc63a5b0937b295c2c218e00857a0935e3de32e67d2d3446c1b4eaef",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/18thProgram.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-06.pdf",
+      "bytes": 2138956,
+      "sha256": "e2b892969c98f1995b1efe4a88aac978a7dfce8f3cf1a703d608c6d917c372fd",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-06.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-08.pdf",
+      "bytes": 183471,
+      "sha256": "6080b58a8c15fef52ac103246967bba46cadbf1cc3defa608da127fc7f1ac0f5",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-08.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-10.pdf",
+      "bytes": 1626047,
+      "sha256": "54d0eb5627dfd420cba17ac01daf2f73688e4a19b9e4b7f890909a822faeeec1",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-10.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-11.pptx",
+      "bytes": 913590,
+      "sha256": "a0e7ac58e13a71381761054c276adea749cdfdef988e65e7c74bf7ea75e41630",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-11.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-12.pptx",
+      "bytes": 2192514,
+      "sha256": "87f4d542d4fcdb8cfd89a9077c68cb57e050f823fbb9b911b069dde6f82a1a68",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-12.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-14.pdf",
+      "bytes": 626111,
+      "sha256": "ce63a7ccb805f6c3225abb6202410b4b82556da951a2e8aea7f6e72638f4c12c",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-14.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-15.pdf",
+      "bytes": 806913,
+      "sha256": "9332a2d884a32e296e071f47ce6c63d7303260e5d0615a64f50a7c9cc7b2124a",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-15.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-16.pptx",
+      "bytes": 88034,
+      "sha256": "165cb96a5b275c34bf56e911a946fb61c4e995033b72e5c40475be0cc11509d9",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-16.pptx",
+      "origin": "original_site"
+    },
+    {
+      "path": "190310/190310-19.pdf",
+      "bytes": 4829628,
+      "sha256": "9c10bb2c5a1b434a5f0970f4ea979841385fa78778c5d9a2f6cb84044b5478ba",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/190310/190310-19.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "19thProgram.pdf",
+      "bytes": 308114,
+      "sha256": "f603f3666fdd7604cf10e934df7c03f25a99e7ad3d06c5f390e7e1578a961d0a",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/19thProgram.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "20thProgram.pdf",
+      "bytes": 390336,
+      "sha256": "c8b4d984efd7ed4942e7a8c96e848cfdbdf329d2342c9ea032019567b0d04bfc",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/20thProgram.pdf",
+      "origin": "original_site"
+    },
+    {
+      "path": "I.jpg",
+      "bytes": 94123,
+      "sha256": "0079ea034d5e757e5c165a79365d161602c14db1747c8b4ca04be1498bbc4285",
+      "source_url": "https://www.alg.cei.uec.ac.jp/itohiro/Games/I.jpg",
+      "origin": "original_site"
+    },
+    {
+      "path": "_external/polyomino_exclusion_google_slides_export.pdf",
+      "bytes": 508197,
+      "sha256": "196a4c5a0519846a0c7923adb16268862074cd97421a9139feb1248342cab7f3",
+      "source_url": "https://docs.google.com/presentation/d/1soN4cPZhibt1vB_r6maJzMB4ZbiDJfT3HfV6guoaIds/edit?usp=sharing",
+      "origin": "google_slides_export"
+    },
+    {
+      "path": "_external/polyomino_exclusion_google_slides_export.pptx",
+      "bytes": 554987,
+      "sha256": "5873db792f173bb8a8dab9aa78ca04ad91995088d0ea75f365d84f27f75c710b",
+      "source_url": "https://docs.google.com/presentation/d/1soN4cPZhibt1vB_r6maJzMB4ZbiDJfT3HfV6guoaIds/export/pptx",
+      "origin": "google_slides_export"
+    },
+    {
+      "path": "_external/three_wise_men_corrected.pdf",
+      "bytes": 2394509,
+      "sha256": "d15c8aa439705d08e03160e63a3ac65a8d308e7170caaca8d2fc00da64be1cb0",
+      "source_url": "https://github.com/u-tokyo-gps-tanaka-lab/three_wise_men/blob/master/three_wise_men.pdf",
+      "origin": "external_original"
+    }
+  ]
+}

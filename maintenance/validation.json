@@ -1,0 +1,17 @@
+{
+  "checked_at_utc": "2026-12-04T08:07:41+00:00",
+  "network_access": false,
+  "checks": {
+    "files": 176,
+    "bytes": 285930501,
+    "html_pages": 22,
+    "local_links": 510,
+    "html_anchors": 320,
+    "external_or_nonlocal_links": 102,
+    "root_relative_links_unverified": 0,
+    "baseline_files": 153
+  },
+  "errors": [],
+  "warnings": [],
+  "passed": true
+}

@@ -1,0 +1,862 @@
+{
+  "checked_at_utc": "2026-12-04T08:08:50.918745+00:00",
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "original_pages": 20,
+    "documented_content_changes": 6,
+    "documented_attribute_changes": 34,
+    "raw_exact_changes_verified": true,
+    "asset_files_verified": 153,
+    "asset_bytes": 285526778,
+    "published_html_pages": 22,
+    "local_links_checked": 510,
+    "html_fragments_checked": 320,
+    "project_prefix_checks": 510,
+    "external_links_not_fetched": 102,
+    "entry_is_original_index": true,
+    "nojekyll_present": true,
+    "all_public_assets_under_25_MiB": true,
+    "screenshot_comparison_performed": false,
+    "visual_limitation": "Chromium executable unavailable in this environment. Fidelity checked at source-text and markup level, not by screenshots.",
+    "documented_unavailable_source_links": 2,
+    "documented_unavailable_source_links_note": "The two unavailable-material notices explicitly identify these original URLs as HTTP 404 provenance. They are not live-resource dependencies and are intentionally retained."
+  },
+  "page_checks": [
+    {
+      "page": "Game050912.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game070316.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game080307.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game090303.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game100301.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game110310.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game120308.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game130301.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game140228.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game150302.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game160307.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game170306.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game180306.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game190310.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game200302.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game220307.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "Game260222.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "OR110916.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "OR121115.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    },
+    {
+      "page": "index.html",
+      "original_sha256_matches": true,
+      "published_sha256_matches": true,
+      "only_recorded_source_changes": true,
+      "doctype_absent": true,
+      "body_attributes_preserved": true,
+      "title_preserved": true,
+      "no_new_styles_or_scripts": true,
+      "no_archive_markup": true
+    }
+  ],
+  "asset_checks": [
+    {
+      "path": "050912/050912-01.pdf",
+      "passed": true
+    },
+    {
+      "path": "050912/050912-02.ppt",
+      "passed": true
+    },
+    {
+      "path": "050912/050912-03.ppt",
+      "passed": true
+    },
+    {
+      "path": "050912/050912-04.ppt",
+      "passed": true
+    },
+    {
+      "path": "050912/050912-05.ppt",
+      "passed": true
+    },
+    {
+      "path": "050912/050912-06.ppt",
+      "passed": true
+    },
+    {
+      "path": "050912/050912-08.pdf",
+      "passed": true
+    },
+    {
+      "path": "050912/050912-10.ppt",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-01.ppt",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-03.pdf",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-04-1.ppt",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-04-2.pdf",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-05.ppt",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-06.ppt",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-07.ppt",
+      "passed": true
+    },
+    {
+      "path": "070316/070316-08.ppt",
+      "passed": true
+    },
+    {
+      "path": "080307/080307-01.ppt",
+      "passed": true
+    },
+    {
+      "path": "080307/080307-02.pdf",
+      "passed": true
+    },
+    {
+      "path": "080307/080307-03.ppt",
+      "passed": true
+    },
+    {
+      "path": "080307/080307-04.ppt",
+      "passed": true
+    },
+    {
+      "path": "080307/080307-05.ppt",
+      "passed": true
+    },
+    {
+      "path": "080307/080307-06.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-01.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-02.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-04.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-05.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-06.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-07.pptx",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-08.pdf",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-09.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-10.ppt",
+      "passed": true
+    },
+    {
+      "path": "090303/090303-11.ppt",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-01.pdf",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-03.pptx",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-04.pdf",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-05.ppt",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-06.pptx",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-07.pdf",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-08.pdf",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-09.ppt",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-10.ppt",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-11.pdf",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-12.pptx",
+      "passed": true
+    },
+    {
+      "path": "100301/100301-13.ppt",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-02.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-03.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-04.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-05.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-06.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-07.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-08.pptx",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-09.pptx",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-10.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-11.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-12.pdf",
+      "passed": true
+    },
+    {
+      "path": "110310/110310-13.pptx",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-02.pdf",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-04.pptx",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-05.pdf",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-06.pdf",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-07.ppt",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-08.pdf",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-09.ppt",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-10.pptx",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-11.pptx",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-12.pdf",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-13.pptx",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-14.pdf",
+      "passed": true
+    },
+    {
+      "path": "120308/120308-15.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-01.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-02.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-03.pptx",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-04-BR.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-04-NA.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-04.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-06.ppt",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-07.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-08.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-12.pdf",
+      "passed": true
+    },
+    {
+      "path": "130301/130301-13.pdf",
+      "passed": true
+    },
+    {
+      "path": "140228/140228-01.pdf",
+      "passed": true
+    },
+    {
+      "path": "140228/140228-03.pptx",
+      "passed": true
+    },
+    {
+      "path": "140228/140228-06.pptx",
+      "passed": true
+    },
+    {
+      "path": "140228/140228-07.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-01.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-02.pptx",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-03.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-04.pptx",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-05.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-06.pptx",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-07.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-08.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-09.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-10.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-11.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-12.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-13.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-14.pptx",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-15.pptx",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-17.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-18.pdf",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-19.pptx",
+      "passed": true
+    },
+    {
+      "path": "160307/160307-20.pdf",
+      "passed": true
+    },
+    {
+      "path": "16thProgram.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-01.pptx",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-02.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-03.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-04.pptx",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-07.pptx",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-08.pptx",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-09.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-10.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-11.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-12.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-14.pptx",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-17.pdf",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-18.pptx",
+      "passed": true
+    },
+    {
+      "path": "170306/170306-25.pptx",
+      "passed": true
+    },
+    {
+      "path": "17thProgram_for_web.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-02.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-04.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-06.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-07.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-08.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-09.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-12.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-13.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-14.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-15.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-16.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-17.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-18.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-19.pptx",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-20.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-25.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-26.pdf",
+      "passed": true
+    },
+    {
+      "path": "180306/180306-27.pdf",
+      "passed": true
+    },
+    {
+      "path": "18thProgram.pdf",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-06.pdf",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-08.pdf",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-10.pdf",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-11.pptx",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-12.pptx",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-14.pdf",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-15.pdf",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-16.pptx",
+      "passed": true
+    },
+    {
+      "path": "190310/190310-19.pdf",
+      "passed": true
+    },
+    {
+      "path": "19thProgram.pdf",
+      "passed": true
+    },
+    {
+      "path": "20thProgram.pdf",
+      "passed": true
+    },
+    {
+      "path": "I.jpg",
+      "passed": true
+    },
+    {
+      "path": "_external/polyomino_exclusion_google_slides_export.pdf",
+      "passed": true
+    },
+    {
+      "path": "_external/polyomino_exclusion_google_slides_export.pptx",
+      "passed": true
+    },
+    {
+      "path": "_external/three_wise_men_corrected.pdf",
+      "passed": true
+    }
+  ]
+}

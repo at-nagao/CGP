@@ -1,0 +1,536 @@
+{
+  "content_changes": [
+    {
+      "page": "Game100301.html",
+      "before": "<a href=\"100301/100301-14.pptx\">発表資料(pptx</a><a href=\"100301/100301-04.pdf\">)</a>",
+      "after": "<a href=\"100301/100301-14.pptx\">発表資料(pptx・リンク切れ)</a>",
+      "reason": "欠損を明示し、閉じ括弧だけが別発表へ移動する元の誤リンクを修正"
+    },
+    {
+      "page": "Game140228.html",
+      "before": "<a href=\"140228/140228-10.pptx\">発表資料(pptx)</a>",
+      "after": "<a href=\"140228/140228-10.pptx\">発表資料(pptx・リンク切れ)</a>",
+      "reason": "取得できない発表資料であることを明示"
+    },
+    {
+      "page": "Game160307.html",
+      "before": "<a href=\"https://github.com/u-tokyo-gps-tanaka-lab/three_wise_men/blob/master/three_wise_men.pdf\">発表資料（修正版）(pdf)</a>（外部サイト）",
+      "after": "<a href=\"https://github.com/u-tokyo-gps-tanaka-lab/three_wise_men/blob/master/three_wise_men.pdf\">発表資料（修正版）(pdf)</a>",
+      "reason": "修正版PDFをサイト内に保存したため外部サイトという表示を削除"
+    },
+    {
+      "page": "Game170306.html",
+      "before": "<a href=\"170306/170306-08.pdf\">発表資料(pdf)</a>",
+      "after": "<a href=\"170306/170306-08.pptx\">発表資料(pptx)</a>",
+      "reason": "欠損PDFに代えて同じ発表の取得済みPPTXを掲載"
+    },
+    {
+      "page": "Game170306.html",
+      "before": "[<a href=\"https://docs.google.com/presentation/d/1soN4cPZhibt1vB_r6maJzMB4ZbiDJfT3HfV6guoaIds/edit?usp=sharing\">Google slideへのリンク</a>]",
+      "after": "[<a href=\"https://docs.google.com/presentation/d/1soN4cPZhibt1vB_r6maJzMB4ZbiDJfT3HfV6guoaIds/edit?usp=sharing\">Google slideへのリンク</a>][<a href=\"_external/polyomino_exclusion_google_slides_export.pdf\" title=\"Google Slidesの2026年12月4日時点のPDF出力\">PDF出力</a> / <a href=\"_external/polyomino_exclusion_google_slides_export.pptx\" title=\"Google Slidesの2026年12月4日時点のPPTX出力\">PPTX出力</a>]",
+      "reason": "Google Slidesへの元リンクを維持し、保存した出力ファイルを形式別に案内"
+    },
+    {
+      "page": "Game180306.html",
+      "before": " -&gt;[<a href=\"CGP1803 program-v2.pdf\">pdf版</a>]",
+      "after": "（PDF版はリンク切れ）",
+      "reason": "欠損PDFリンクを非リンク注記に変更。直後のHTMLプログラムはそのまま維持"
+    }
+  ],
+  "attribute_changes": [
+    {
+      "page": "Game050912.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game070316.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game080307.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game090303.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game100301.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game100301.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "100301/100301-14.pptx",
+      "after": "unavailable/100301-14.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game110310.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game120308.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game130301.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game130301.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game140228.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game140228.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game140228.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "140228/140228-10.pptx",
+      "after": "unavailable/140228-10.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game150302.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game150302.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game160307.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game160307.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game160307.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "https://github.com/u-tokyo-gps-tanaka-lab/three_wise_men/blob/master/three_wise_men.pdf",
+      "after": "_external/three_wise_men_corrected.pdf",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game170306.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game170306.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game170306.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/Game100301.html#anchor3",
+      "after": "Game100301.html#anchor3",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game180306.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game180306.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game190310.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game190310.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game200302.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game200302.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game220307.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game220307.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "Game260222.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "Game260222.html",
+      "tag": "a",
+      "attribute": "href",
+      "before": "http://www.alg.cei.uec.ac.jp/itohiro/Games/",
+      "after": "index.html",
+      "reason": "local_resource"
+    },
+    {
+      "page": "OR110916.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "OR121115.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    },
+    {
+      "page": "index.html",
+      "tag": "meta",
+      "attribute": "content",
+      "before": "text/html;CHARSET=x-sjis",
+      "after": "text/html;CHARSET=UTF-8",
+      "reason": "charset"
+    }
+  ],
+  "pages": [
+    {
+      "page": "Game050912.html",
+      "original_sha256": "995f76a5562a18dcfa2170ad7744e3ca5b151e1de357d34d17123d98515212d1",
+      "published_sha256": "372c7a165649d72ffa967f72cf60e6a37538be6dad63a00df4bd6ecb4a73bb45",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "Game070316.html",
+      "original_sha256": "51f60a6353866f5bfd539e72748248fdc573d09f949017c1221970b5709678ac",
+      "published_sha256": "51b332b3beba6a36998898be168a53952311bf633e18101c6c20550c5be019d5",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "Game080307.html",
+      "original_sha256": "de81bcc54a2c61d116c37ab602458d204c413c407155ce4bac54a4a02b925dec",
+      "published_sha256": "b9e7c8a2f6d4b7e7ccb334986377fe0173472de4b7f55747a9fc023482fc727e",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "Game090303.html",
+      "original_sha256": "b62ef9f55715605899e10d872e10ad4530974be730912a46a5431e9c1b7a09ad",
+      "published_sha256": "9a08056c80e6f920939469c8ad84ba5b37f53565b1e8af46e0d2c259df641b88",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "Game100301.html",
+      "original_sha256": "2c420c578cb2e4bd420c34c9cb680816a3e3d1e51417dd58e0bf0637d5d55ed7",
+      "published_sha256": "9b7296a23ff28b9b26ee7778d152b5b3847ad97afa8d95dc88318837dee769d4",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 1,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "Game110310.html",
+      "original_sha256": "5b4c9c2f0dee709f7e570a3e7155549014af1f7835b517e1758f64200646188b",
+      "published_sha256": "37a122c378ea8c792a69d796d0c3afbec504d09a099eecbba659e6714c9a6ab6",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "Game120308.html",
+      "original_sha256": "6a91aee9c387be7ae6394d16f0c307e189b9ae4b8a4ae8578359f4a6d69d4c3f",
+      "published_sha256": "ee3b8b3c9f361aaa56dbc40268511017229e6476a5919f1bced40a510cb5b107",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "Game130301.html",
+      "original_sha256": "60df5d0326aa71562a88a76e320c389712c0d9f245c9e9c63bbaeb2d56c6ba65",
+      "published_sha256": "f3c4e79e4bf72d538c2951aff2ff09828c9c5331aad5e585876d9c2b1de33afa",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "Game140228.html",
+      "original_sha256": "3354bafb6fb706f24668b5cdc1fef4d2d9ce16b832c8d08cb73d248dd748b5a9",
+      "published_sha256": "fef6e3626f94b36bfb2f5cdfcd12d71fbdd79b57db4c9d60af9d8b70a2eeb0d4",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 1,
+      "attribute_change_count": 3
+    },
+    {
+      "page": "Game150302.html",
+      "original_sha256": "29885a5942b4a5520ac789c3b5270fbaf5766d0c809f54e7a6937cf8529ef23f",
+      "published_sha256": "03c176d00a38fe19c8f6b55ad631f37d49ee7b2a1f64fda2cba3af798a2ef238",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "Game160307.html",
+      "original_sha256": "4dda331b8f17ad507cc517346fd1e4044434c4045138309709c7d7c7d1df9786",
+      "published_sha256": "215769c681b0296162845859f8dcc0107b8b7f1b81b17f6782ed7d1666e04b1e",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 1,
+      "attribute_change_count": 3
+    },
+    {
+      "page": "Game170306.html",
+      "original_sha256": "ecaa6fb41692e0d839107c3ce1e18503313909cb74b156d79f7d4e22def1bd0d",
+      "published_sha256": "e6f1501a69e6e6caf81d27f6dc236a48dd96f89a84df1233fb82cd2e419935d2",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 2,
+      "attribute_change_count": 3
+    },
+    {
+      "page": "Game180306.html",
+      "original_sha256": "6969e4700458c3f4527ef5a10011738a1fcb09a6bdfa35c3be3527a595fd10ab",
+      "published_sha256": "eab41289f7f9c7db6a27052fee99a736e445060266c01afa585532a682efae8a",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 1,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "Game190310.html",
+      "original_sha256": "37f8c6206aba8156b0e0993ec572796a8e7b70e0372f1a3bb3a117e5389c91cd",
+      "published_sha256": "d72e447d78d8dfada3c309dd635794ee00734e34496ba80fc46b8408ebcbd5bd",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "Game200302.html",
+      "original_sha256": "60d4bfb73a8792083235e1ee25637a4cae0a6ea16bb59254aef0bea939c6ffce",
+      "published_sha256": "338a9a51b25dc1e001e5caa2ef1d46ecc6a244fe1edb9d4b18053491e30f3f61",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "Game220307.html",
+      "original_sha256": "f134835c517670f60190d6261ffcb60a13b8b56e69c4b2d5223fca40e35178a0",
+      "published_sha256": "63172951b9844dee2f56be3a53a30824cf1bb5ccbb46a37fe336be034dfb7e72",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "Game260222.html",
+      "original_sha256": "a0ca7ab680a721c9c7cdc47c9db2b98fec799c7c59a589adc134c1489c413213",
+      "published_sha256": "3a232879a2c929327a46af5e37d345b81c0ea81fc5685e73e7454ac358c655d0",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 2
+    },
+    {
+      "page": "OR110916.html",
+      "original_sha256": "559226d2d552b958c116079bf866a8835318b26219f0f40e98dbfdd6cdcaab51",
+      "published_sha256": "2c075ed5c48ffb1c77f351cc37feb4be087dca218ba4a5834ef7e2a3e0b86a98",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "OR121115.html",
+      "original_sha256": "f60462d08f9cf644070496e811bde3b2ee9584d542f128c5ceda177986b6154f",
+      "published_sha256": "7afbf16c0e854883eb49b1b648e94226b0026f3af51aeaab99a0d32dcf83e3cf",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    },
+    {
+      "page": "index.html",
+      "original_sha256": "2c09807d14e06134af2b0f3559bb839427bf72b8d80e084f5251016f19441a7e",
+      "published_sha256": "a38f3671337bf88acd8f3eb4bf01edf60712b16c3ff161c585391a927384e32a",
+      "source_encoding": "cp932",
+      "published_encoding": "utf-8",
+      "doctype_added": false,
+      "source_markup_preserved_except_recorded_changes": true,
+      "content_change_count": 0,
+      "attribute_change_count": 1
+    }
+  ]
+}
